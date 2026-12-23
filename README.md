@@ -24,7 +24,9 @@
 | Yearly | _set your price_ | All features, updates, priority support |
 | Lifetime | _set your price_ | All features, lifetime updates |
 
-7-day free trial included. Activate in-app: **🔑 License activation**
+7-day free trial included.
+
+**Buy via Telegram:** message [@hiptyhezo](https://t.me/hiptyhezo) — pick a plan, pay, send proof, and your license key is delivered automatically. Activate in-app: **🔑 License activation**
 with the email used at purchase and your license key.
 
 ## Download
