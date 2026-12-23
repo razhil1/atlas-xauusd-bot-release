@@ -20,9 +20,9 @@
 
 | Plan | Price | Includes |
 |---|---|---|
-| Monthly | _set your price_ | All features, updates |
-| Yearly | _set your price_ | All features, updates, priority support |
-| Lifetime | _set your price_ | All features, lifetime updates |
+| Monthly | **$29** | All features, updates |
+| Yearly | **$199** | All features, updates, priority support |
+| Lifetime | **$399** | All features, lifetime updates |
 
 7-day free trial included.
 
